@@ -237,3 +237,11 @@ https://docs.algovoi.co.uk/canonicalisation-substrate
 ```
 
 The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#adopt-the-substrate
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): the JWS compliance receipt verifier
+- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): the standalone audit-bundle verifier behind verify.algovoi.co.uk
+- [`algovoi-receipt-sentinel`](https://github.com/chopmob-cloud/algovoi-receipt-sentinel): the tenant-side receipt and webhook abuse monitor
+<!-- related:end -->
